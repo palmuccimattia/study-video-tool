@@ -1,0 +1,26 @@
+# segreti
+.eleven_key
+.DS_Store
+**/.env
+**/.env.local
+
+# python
+venv/
+__pycache__/
+*.pyc
+
+# node
+**/node_modules/
+
+# output generati
+out/*.mp4
+out/frames/
+out/stills/
+remotion/public/*.wav
+remotion/public/*.timeline.json
+remotion/public/*.visuals.json
+content/*.timeline.json
+# NB: content/<id>.json e content/<id>.visuals.json SONO tracciati (sono autoriali)
+
+# cache remotion
+**/.remotion/

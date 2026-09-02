@@ -1,0 +1,20 @@
+{
+ "visuals": [
+  {
+   "fromStep": 0,
+   "toStep": 0,
+   "template": "title",
+   "eyebrow": "Demo",
+   "title": "Esempio",
+   "sub": "Sostituisci con i tuoi contenuti"
+  },
+  {
+   "fromStep": 2,
+   "toStep": 2,
+   "template": "define",
+   "badge": "Nota",
+   "term": "content/<id>.json",
+   "def": "Qui scrivi lo storyboard reale della tua lezione (vedi AGENTS.md paragrafo 4)."
+  }
+ ]
+}

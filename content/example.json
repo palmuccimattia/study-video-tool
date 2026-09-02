@@ -1,0 +1,39 @@
+{
+ "fps": 30,
+ "steps": [
+  {
+   "kind": "speech",
+   "sec": "Introduzione",
+   "text": "Benvenuto: questo e' un esempio di lezione generata con questo strumento.",
+   "key": "esempio"
+  },
+  {
+   "kind": "graphic",
+   "template": "trio",
+   "badge": "Schema",
+   "title": "Tre concetti chiave",
+   "data": {
+    "cards": [
+     [
+      "Uno",
+      "primo concetto"
+     ],
+     [
+      "Due",
+      "secondo concetto"
+     ],
+     [
+      "Tre",
+      "terzo concetto"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "speech",
+   "sec": "Come procedere",
+   "text": "Sostituisci questo storyboard con la tua prima lezione reale.",
+   "key": "lezione"
+  }
+ ]
+}

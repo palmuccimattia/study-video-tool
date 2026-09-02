@@ -1,0 +1,20 @@
+# Dipendenze Python della pipeline (installate da ./setup.sh in venv/)
+
+# comuni a tutti i backend TTS
+numpy
+soundfile
+
+# lettura PDF (Passo A / pdf-reader)
+pymupdf
+
+# --- ElevenLabs (gen_audio_eleven.py) ---
+requests
+
+# --- Kokoro locale, gratis (gen_audio.py) ---
+kokoro
+espeakng-loader
+phonemizer
+
+# --- Azure TTS, opzionale (gen_audio_azure.py) ---
+# scommenta se vuoi usare Azure invece di ElevenLabs/Kokoro
+# azure-cognitiveservices-speech
