@@ -4,7 +4,7 @@
 - **Branch di partenza (da ripristinare)**: `main` (working tree pulito)
 - **Branch di questa revisione**: `fix/sicurezza-study-video-tool`, creato da `origin/main`
 - **Base della PR**: `main` (`origin/develop` non esiste)
-- **PR**: link nel report di revisione (aggiornato dopo la creazione)
+- **PR**: https://github.com/palmuccimattia/study-video-tool/pull/1
 - **Remote**: `github.com/palmuccimattia/study-video-tool` (account personale), **repo PUBBLICA**
 - **Blocco controllato**: 1 (segreti e configurazione)
 
