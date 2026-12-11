@@ -3,6 +3,10 @@
 .DS_Store
 **/.env
 **/.env.local
+**/.env.*
+!**/.env.example
+*.pem
+*.key
 
 # python
 venv/
@@ -24,3 +28,7 @@ content/*.timeline.json
 
 # cache remotion
 **/.remotion/
+
+# PDF delle lezioni: materiale personale (e spesso protetto), mai nella repo pubblica
+PDF/*
+!PDF/.gitkeep
